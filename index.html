@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amaan | Full Stack Web & App Developer — Founder, Amaan Web Tech</title>
+  <meta name="description" content="Amaan — Full Stack Web & App Developer (React, React Native, Node.js, MySQL, MongoDB). Founder of Amaan Web Tech. Builder of RozgarPlace, TeamChat and a GST billing system used daily in real business." />
+  <meta property="og:title" content="Amaan | Full Stack Web & App Developer" />
+  <meta property="og:description" content="I build fast, real-world web & mobile apps that businesses actually use." />
+  <meta property="og:image" content="assets/img/amaan.jpg" />
+  <meta name="theme-color" content="#07090f" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">A<span>.</span></div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress" id="progress"></div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Amaan<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="tel:+918791601241" class="btn btn-primary btn-sm nav-cta">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="grid-lines"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <div class="badge reveal"><span class="dot"></span> Available for internships & freelance projects</div>
+          <h1 class="reveal">
+            Hi, I'm <span class="grad">Amaan</span>.<br />
+            I build <span class="typed" id="typed">web apps</span><span class="caret">|</span>
+          </h1>
+          <p class="lead reveal">
+            Full Stack Web & App Developer and founder of <strong>Amaan Web Tech</strong>.
+            I don't just make demos — I ship software that real businesses use <em>every single day</em>.
+          </p>
+          <div class="hero-cta reveal">
+            <a href="#contact" class="btn btn-primary">Let's Work Together
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#projects" class="btn btn-ghost">See My Work</a>
+          </div>
+          <div class="hero-socials reveal">
+            <a href="https://github.com/amaanwebtech" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/amaan-web-tech-63ab83304" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="mailto:amaan.web.developer.8791@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+            <a href="https://rozgarplace.in" target="_blank" rel="noopener" aria-label="RozgarPlace">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="photo-ring">
+            <div class="photo-wrap tilt">
+              <img src="assets/img/amaan.jpg" alt="Amaan — Full Stack Developer" />
+            </div>
+          </div>
+          <div class="float-card fc1">
+            <div class="fc-icon">🚀</div>
+            <div><strong>100+ users</strong><span>RozgarPlace, zero ads</span></div>
+          </div>
+          <div class="float-card fc2">
+            <div class="fc-icon">🧾</div>
+            <div><strong>In daily use</strong><span>GST Billing Software</span></div>
+          </div>
+          <div class="float-card fc3">
+            <div class="fc-icon">🏢</div>
+            <div><strong>Founder</strong><span>Amaan Web Tech (MSME)</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats">
+        <div class="stat reveal"><div class="num"><span class="count" data-to="2">0</span>+</div><p>Years building real apps</p></div>
+        <div class="stat reveal"><div class="num"><span class="count" data-to="100">0</span>+</div><p>Organic users on RozgarPlace</p></div>
+        <div class="stat reveal"><div class="num"><span class="count" data-to="6">0</span>+</div><p>Products & client sites shipped</p></div>
+        <div class="stat reveal"><div class="num"><span class="count" data-to="16">0</span></div><p>Automated tests in TeamChat CI</p></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>React.js</span><span>✦</span><span>React Native</span><span>✦</span><span>Node.js</span><span>✦</span><span>Express</span><span>✦</span><span>TypeScript</span><span>✦</span><span>MongoDB</span><span>✦</span><span>MySQL</span><span>✦</span><span>Socket.io</span><span>✦</span><span>Redis</span><span>✦</span><span>Docker</span><span>✦</span><span>Tailwind CSS</span><span>✦</span>
+        <span>React.js</span><span>✦</span><span>React Native</span><span>✦</span><span>Node.js</span><span>✦</span><span>Express</span><span>✦</span><span>TypeScript</span><span>✦</span><span>MongoDB</span><span>✦</span><span>MySQL</span><span>✦</span><span>Socket.io</span><span>✦</span><span>Redis</span><span>✦</span><span>Docker</span><span>✦</span><span>Tailwind CSS</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about-img reveal">
+          <img src="assets/img/rozgarplace.jpg" alt="Amaan presenting RozgarPlace" loading="lazy" />
+          <div class="about-tag">
+            <span class="live-dot"></span> Live product: <a href="https://rozgarplace.in" target="_blank" rel="noopener">rozgarplace.in</a>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="eyebrow reveal">About me</span>
+          <h2 class="reveal">A developer who thinks like a <span class="grad">founder</span>.</h2>
+          <p class="reveal">
+            I'm a B.Tech Computer Science student (AKTU) from Baraut, Uttar Pradesh, with <strong>2+ years</strong> of hands-on experience
+            building and deploying real-world web and mobile applications using React, React Native, Node.js, Express, MySQL and MongoDB —
+            including real-time apps with Socket.io.
+          </p>
+          <p class="reveal">
+            While studying, I founded <strong>Amaan Web Tech</strong>, an MSME-registered company. Our first product,
+            <strong>RozgarPlace</strong>, crossed 100+ users without a single rupee spent on ads. I've also built
+            a GST billing system my family's business runs on daily.
+          </p>
+          <p class="reveal">
+            I also teach programming in Hindi on my YouTube channel — because explaining code clearly is how you truly master it.
+          </p>
+          <div class="about-points reveal">
+            <div><span>✓</span> Clean, scalable code</div>
+            <div><span>✓</span> Business-first thinking</div>
+            <div><span>✓</span> Fast delivery & clear communication</div>
+            <div><span>✓</span> Tested, secure, production-ready</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section alt" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal">What I can do for you</span>
+          <h2 class="reveal">Turning ideas into <span class="grad">products that work</span>.</h2>
+          <p class="reveal">Whether you're a business that needs software, or a team that needs a hungry developer — here's how I help.</p>
+        </div>
+        <div class="services">
+          <div class="service card reveal">
+            <div class="s-icon">💻</div>
+            <h3>Full Stack Web Apps</h3>
+            <p>Complete web applications with React frontends, Node/Express APIs and MySQL or MongoDB databases — built to scale.</p>
+          </div>
+          <div class="service card reveal">
+            <div class="s-icon">📱</div>
+            <h3>Mobile Apps</h3>
+            <p>Cross-platform Android & iOS apps with React Native and Expo — one codebase, native feel.</p>
+          </div>
+          <div class="service card reveal">
+            <div class="s-icon">🧾</div>
+            <h3>Business Software</h3>
+            <p>Billing, inventory, GST invoicing, quotations, reports, Excel exports — custom tools that save hours every day.</p>
+          </div>
+          <div class="service card reveal">
+            <div class="s-icon">⚡</div>
+            <h3>Real-Time Systems</h3>
+            <p>Chat, live notifications, presence and dashboards using WebSockets (Socket.io) and Redis.</p>
+          </div>
+          <div class="service card reveal">
+            <div class="s-icon">🛒</div>
+            <h3>E-commerce & Business Sites</h3>
+            <p>Fast, responsive, SEO-friendly websites and online stores — designed to convert visitors into customers.</p>
+          </div>
+          <div class="service card reveal">
+            <div class="s-icon">🔐</div>
+            <h3>Secure APIs & DevOps</h3>
+            <p>JWT auth with refresh tokens, validation, rate limiting, automated tests, Docker and CI with GitHub Actions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal">Industry-oriented projects</span>
+          <h2 class="reveal">Projects that are <span class="grad">live & in use</span>.</h2>
+          <p class="reveal">Not tutorial clones — real software solving real problems for real people.</p>
+        </div>
+
+        <!-- Featured 1 -->
+        <article class="project featured reveal">
+          <div class="p-visual p-visual-billing">
+            <div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i><span>GST Invoice #1042</span></div>
+              <div class="mock-body">
+                <div class="mock-row head"><span>Item</span><span>Qty</span><span>GST</span><span>Amount</span></div>
+                <div class="mock-row"><span>Drill Machine</span><span>2</span><span>18%</span><span>₹ 7,080</span></div>
+                <div class="mock-row"><span>Spanner Set</span><span>5</span><span>18%</span><span>₹ 2,950</span></div>
+                <div class="mock-row"><span>Angle Grinder</span><span>1</span><span>18%</span><span>₹ 4,130</span></div>
+                <div class="mock-total"><span>Grand Total</span><strong>₹ 14,160</strong></div>
+                <div class="mock-chips"><span>Print / PDF</span><span>Export to CA ✓</span><span>Quotation → Bill</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="p-info">
+            <div class="io-badge">🏭 Industry-Oriented Project</div>
+            <div class="p-label"><span class="live-dot"></span> In daily business use</div>
+            <h3>Bharat Tools — GST Billing Software</h3>
+            <p>
+              A complete GST billing system running every day at Bharat Tools. It replaced manual paperwork with a fast,
+              searchable system the owner and accountant both rely on.
+            </p>
+            <ul class="p-features">
+              <li>GST invoices with print / PDF</li>
+              <li>Quotations → GST bill in one click</li>
+              <li>Search by bill no., buyer or GSTIN</li>
+              <li>One-click Excel export for the CA, auto-marked "Sent to CA"</li>
+              <li>Product catalogues with photos, purchase bills</li>
+              <li>Courier records & printable address labels</li>
+            </ul>
+            <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MySQL</span></div>
+          </div>
+        </article>
+
+        <!-- Featured 2 -->
+        <article class="project featured reverse reveal">
+          <div class="p-visual p-visual-chat">
+            <div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i><span># general — TeamChat</span></div>
+              <div class="chat">
+                <div class="chat-side">
+                  <b>Channels</b>
+                  <span class="active"># general</span>
+                  <span># dev <em>3</em></span>
+                  <span>🔒 design</span>
+                  <b>Direct</b>
+                  <span><i class="on"></i> Riya</span>
+                  <span><i></i> Arjun</span>
+                </div>
+                <div class="chat-main">
+                  <div class="msg"><div class="av">R</div><div><b>Riya</b><p>Deploy done? 🚀</p></div></div>
+                  <div class="msg"><div class="av a2">A</div><div><b>Amaan</b><p>Yes! CI passed — all 16 tests green ✅</p><span class="react">🔥 3 &nbsp; 👍 2</span></div></div>
+                  <div class="typing"><span></span><span></span><span></span> Arjun is typing…</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="p-info">
+            <div class="io-badge">🏭 Industry-Oriented Project</div>
+            <div class="p-label">Open source · Production-grade</div>
+            <h3>TeamChat — Real-Time Team Chat</h3>
+            <p>
+              A Slack-style messaging platform with workspaces, roles, channels, DMs and threads — engineered with the security
+              and scalability practices used by professional teams.
+            </p>
+            <ul class="p-features">
+              <li>Real-time threads, reactions, @mentions, file sharing</li>
+              <li>Presence, typing indicators, unread counts, read receipts</li>
+              <li>JWT + rotating refresh tokens (httpOnly cookies)</li>
+              <li>Zod validation & rate limiting</li>
+              <li>Horizontally scalable via Socket.io Redis adapter</li>
+              <li>16 integration tests, Docker Compose, GitHub Actions CI</li>
+            </ul>
+            <div class="tags"><span>React</span><span>TypeScript</span><span>Socket.io</span><span>MongoDB</span><span>Redis</span><span>Docker</span></div>
+            <a href="https://github.com/amaanwebtech/TeamChat" target="_blank" rel="noopener" class="link-arrow">View on GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Featured 3 -->
+        <article class="project featured reveal">
+          <div class="p-visual p-visual-img">
+            <img src="assets/img/rozgarplace.jpg" alt="RozgarPlace website" loading="lazy" />
+          </div>
+          <div class="p-info">
+            <div class="io-badge">🏭 Industry-Oriented Project</div>
+            <div class="p-label"><span class="live-dot"></span> Live · rozgarplace.in</div>
+            <h3>RozgarPlace — "Kaam Dhundo, Kaam Do"</h3>
+            <p>
+              The first product of Amaan Web Tech — a work platform where people can find jobs, hire workers, book
+              mistri & services, and sell products. Built, launched and grown to <strong>100+ users organically</strong>, with zero ad spend.
+            </p>
+            <ul class="p-features">
+              <li>Job seekers, employers & service providers on one platform</li>
+              <li>Multi-language (English / Hindi)</li>
+              <li>Post ads, browse categories, manage account</li>
+            </ul>
+            <div class="tags"><span>React</span><span>Node.js</span><span>MySQL</span><span>Hostinger</span></div>
+            <a href="https://rozgarplace.in" target="_blank" rel="noopener" class="link-arrow">Visit live site →</a>
+          </div>
+        </article>
+
+        <!-- Small projects -->
+        <div class="mini-projects">
+          <div class="mini card reveal">
+            <div class="mini-top"><span class="mini-icon">🩸</span></div>
+            <div class="io-badge">🏭 Industry-Oriented Project</div>
+            <h4>DonorHub</h4>
+            <p>A web platform to connect and manage donors — making help easier to find.</p>
+            <div class="tags"><span>Full Stack</span><span>Database</span></div>
+          </div>
+          <div class="mini card reveal">
+            <div class="mini-top"><span class="mini-icon">🏪</span><span class="live-pill">Clients</span></div>
+            <div class="io-badge">🏭 Industry-Oriented Project</div>
+            <h4>Client Business Websites</h4>
+            <p>Business websites for clients with React frontend, Node/Express backend and MySQL — deployed on Hostinger.</p>
+            <div class="tags"><span>React</span><span>Express</span><span>MySQL</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal">Tech stack</span>
+          <h2 class="reveal">Tools I use to <span class="grad">build & ship</span>.</h2>
+        </div>
+        <div class="skills">
+          <div class="skill-group card reveal">
+            <h4>Frontend</h4>
+            <div class="chips"><span>React.js</span><span>React Native</span><span>TypeScript</span><span>JavaScript</span><span>Tailwind CSS</span><span>Bootstrap</span><span>TanStack Query</span><span>Zustand</span><span>HTML5</span><span>CSS3</span></div>
+          </div>
+          <div class="skill-group card reveal">
+            <h4>Backend</h4>
+            <div class="chips"><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>Socket.io</span><span>JWT Auth</span><span>PHP (basics)</span><span>Python</span><span>C</span></div>
+          </div>
+          <div class="skill-group card reveal">
+            <h4>Database</h4>
+            <div class="chips"><span>MySQL</span><span>MongoDB</span><span>Mongoose</span><span>Redis</span></div>
+          </div>
+          <div class="skill-group card reveal">
+            <h4>Testing & DevOps</h4>
+            <div class="chips"><span>Vitest</span><span>Supertest</span><span>Docker</span><span>GitHub Actions</span><span>Git & GitHub</span></div>
+          </div>
+          <div class="skill-group card reveal">
+            <h4>Deploy & Tools</h4>
+            <div class="chips"><span>Hostinger</span><span>Expo</span><span>XAMPP</span><span>AI Tools</span><span>Prompt Engineering</span></div>
+          </div>
+          <div class="skill-group card reveal">
+            <h4>Also exploring</h4>
+            <div class="chips"><span>Data Science</span><span>Cybersecurity</span><span>Kali Linux</span><span>3D Modeling</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section" id="journey">
+      <div class="container journey">
+        <div class="journey-text">
+          <span class="eyebrow reveal">Journey & achievements</span>
+          <h2 class="reveal">Started early. <span class="grad">Building fast.</span></h2>
+          <div class="timeline">
+            <div class="t-item reveal">
+              <div class="t-dot"></div>
+              <span class="t-time">2026</span>
+              <h4>Smart India Hackathon 2026 — Internal Round</h4>
+              <p>Presented our team's solution at the SIH 2026 Internal Hackathon at Dewan VS Institute of Engineering & Technology.</p>
+            </div>
+            <div class="t-item reveal">
+              <div class="t-dot"></div>
+              <span class="t-time">Founder</span>
+              <h4>Founded Amaan Web Tech (MSME Registered)</h4>
+              <p>Started a registered tech company while pursuing B.Tech — launched RozgarPlace, our first product.</p>
+            </div>
+            <div class="t-item reveal">
+              <div class="t-dot"></div>
+              <span class="t-time">Growth</span>
+              <h4>RozgarPlace crossed 100+ users</h4>
+              <p>Pure organic growth — zero advertising spend.</p>
+            </div>
+            <div class="t-item reveal">
+              <div class="t-dot"></div>
+              <span class="t-time">Recognition</span>
+              <h4>Certificate at Technophilia</h4>
+              <p>Technical fest of Dewan VS Institute of Engineering and Technology.</p>
+            </div>
+            <div class="t-item reveal">
+              <div class="t-dot"></div>
+              <span class="t-time">Education</span>
+              <h4>B.Tech, Computer Science & Engineering</h4>
+              <p>Dewan VS Institute of Engineering & Technology (AKTU) — currently pursuing.</p>
+            </div>
+          </div>
+        </div>
+        <div class="journey-img reveal">
+          <img src="assets/img/hackathon.jpg" alt="Amaan presenting at Smart India Hackathon 2026 internal round" loading="lazy" />
+          <div class="caption">🎤 Presenting at Smart India Hackathon 2026 — Internal Round</div>
+        </div>
+      </div>
+
+      <div class="container">
+        <h3 class="certs-title reveal">Certifications</h3>
+        <div class="certs">
+          <a class="cert reveal" href="assets/img/elevizo-data-science-certificate.png" target="_blank" rel="noopener" title="View certificate"><span>📊</span><div><b>Data Science — Verified Assessment</b><small>Elevizo · Dec 2026 · ID: ELEV-2026-S4Y26E8P · View ↗</small></div></a>
+          <div class="cert reveal"><span>🛡️</span><div><b>Full Cybersecurity Course: Ethical Hacking & Defense</b><small>Udemy</small></div></div>
+          <div class="cert reveal"><span>🏢</span><div><b>Udyam Registration (MSME) — Amaan Web Tech</b><small>Govt. of India</small></div></div>
+          <div class="cert reveal"><span>🧑‍💻</span><div><b>Full Stack Web Developer Assessment</b><small>LearnTube.ai</small></div></div>
+          <div class="cert reveal"><span>🎨</span><div><b>Frontend Development (HTML)</b><small>Great Learning</small></div></div>
+          <div class="cert reveal"><span>🐘</span><div><b>PHP For Beginners</b><small>Great Learning</small></div></div>
+          <div class="cert reveal"><span>🌐</span><div><b>Website Designing</b><small>Aptech Learning</small></div></div>
+          <div class="cert reveal"><span>🤖</span><div><b>ChatGPT for Everyone</b><small>LearnPrompting</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="container cta-inner reveal">
+        <h2>Have an idea or an opening? <br /><span class="grad">Let's build it together.</span></h2>
+        <p>I reply fast. A 10-minute call is all it takes to get started.</p>
+        <div class="hero-cta center">
+          <a href="tel:+918791601241" class="btn btn-primary">📞 Call +91 87916 01241</a>
+          <a href="https://wa.me/918791601241?text=Hi%20Amaan%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div class="contact-info">
+          <span class="eyebrow reveal">Contact</span>
+          <h2 class="reveal">Let's talk about <span class="grad">your project</span>.</h2>
+          <p class="reveal">Internship opportunity, freelance project, or a full product — tell me about it and I'll get back to you the same day.</p>
+          <a class="c-item reveal" href="tel:+918791601241">
+            <span class="c-icon">📞</span><div><small>Phone</small><b>+91 87916 01241</b></div>
+          </a>
+          <a class="c-item reveal" href="mailto:amaan.web.developer.8791@gmail.com">
+            <span class="c-icon">✉️</span><div><small>Email</small><b>amaan.web.developer.8791@gmail.com</b></div>
+          </a>
+          <div class="c-item reveal">
+            <span class="c-icon">📍</span><div><small>Location</small><b>Baraut, Uttar Pradesh · Open to remote</b></div>
+          </div>
+        </div>
+        <form class="contact-form card reveal" id="contactForm">
+          <div class="row">
+            <label>Your name<input type="text" name="name" required placeholder="Rahul Sharma" /></label>
+            <label>Phone / Email<input type="text" name="reach" required placeholder="How can I reach you?" /></label>
+          </div>
+          <label>I'm interested in
+            <select name="type">
+              <option>Internship / Job opportunity</option>
+              <option>Website for my business</option>
+              <option>Web application / software</option>
+              <option>Mobile app</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="4" required placeholder="Tell me a little about your project or role…"></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-whatsapp" data-via="whatsapp">Send on WhatsApp</button>
+            <button type="submit" class="btn btn-ghost" data-via="email">Send via Email</button>
+          </div>
+          <p class="form-note">Your message opens directly in WhatsApp or your email app — no spam, no middleman.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">Amaan<span>.</span></a>
+      <p>© <span id="year"></span> Amaan · Amaan Web Tech. Designed & built from scratch with HTML, CSS & JS.</p>
+      <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-float" href="https://wa.me/918791601241?text=Hi%20Amaan%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 1 1 7.98 4.41zm8-17.43A11.3 11.3 0 0 0 12.05.75C5.83.75.77 5.8.77 12.02c0 1.99.52 3.93 1.51 5.64L.67 23.5l5.98-1.57a11.25 11.25 0 0 0 5.39 1.37h.01c6.22 0 11.28-5.06 11.28-11.28 0-3.01-1.17-5.85-3.3-7.98z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
