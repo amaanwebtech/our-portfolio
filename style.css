@@ -397,3 +397,6 @@ a.c-item:hover { border-color: var(--accent); transform: translateX(6px); }
 .chips span i.on-dark { color: #e8ecf4 !important; }
 .chips span:hover i { color: #111 !important; }
 .chips span:hover i.emo { filter: none; }
+.chips span .claude-logo { flex-shrink: 0; transition: transform .4s ease; }
+.chips span:hover .claude-logo { transform: rotate(45deg); }
+.chips span:hover .claude-logo g { fill: #111; }
