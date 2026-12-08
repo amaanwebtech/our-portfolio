@@ -389,3 +389,11 @@ a.c-item:hover { border-color: var(--accent); transform: translateX(6px); }
   .reveal { opacity: 1; transform: none; }
 }
 @media (hover: none) { .cursor-glow { display: none; } }
+
+/* Skill icons */
+.chips span { display: inline-flex; align-items: center; gap: 8px; }
+.chips span i { font-size: 18px; line-height: 1; font-style: normal; transition: color .25s, filter .25s; }
+.chips span i.emo { font-size: 16px; }
+.chips span i.on-dark { color: #e8ecf4 !important; }
+.chips span:hover i { color: #111 !important; }
+.chips span:hover i.emo { filter: none; }
