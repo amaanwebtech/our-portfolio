@@ -257,6 +257,18 @@ h2 { font-size: clamp(30px, 4.4vw, 50px); font-weight: 800; }
 .chips span { font-size: 14px; padding: 8px 14px; border-radius: 10px; background: rgba(255,255,255,.04); border: 1px solid var(--card-border); transition: .25s; cursor: default; }
 .chips span:hover { background: var(--accent); color: #111; border-color: var(--accent); transform: translateY(-2px); }
 
+.skill-wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: center;
+  background: radial-gradient(circle at 0% 0%, rgba(245,184,61,.12), transparent 55%), var(--card); }
+.sw-head { display: flex; gap: 18px; align-items: flex-start; }
+.sw-icon { width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; font-size: 26px; background: rgba(245,184,61,.15); flex-shrink: 0; }
+.skill-wide h4 { margin-bottom: 8px; }
+.skill-wide p { color: var(--muted); font-size: 15px; }
+.tools { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.tool { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--card-border); background: rgba(255,255,255,.03); font-weight: 600; font-size: 15px; transition: .25s; }
+.tool span { font-size: 20px; }
+.tool:hover { border-color: var(--accent); transform: translateY(-3px); }
+@media (max-width: 880px) { .skill-wide { grid-template-columns: 1fr; } }
+
 /* Journey */
 .journey { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: start; }
 .journey-text h2 { margin-bottom: 40px; }
